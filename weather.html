@@ -447,6 +447,331 @@
           font-size: 8px;
         }
       }
+
+      /* AQUAMIND WEATHER - SUNSET FARM THEME */
+
+      body {
+        background-color: #071a17 !important;
+
+        background-image:
+          linear-gradient(rgba(3, 18, 25, 0.48), rgba(3, 20, 17, 0.72)),
+          url("./images/weather-bg.jpg") !important;
+
+        background-size: cover !important;
+        background-position: center center !important;
+        background-attachment: fixed !important;
+        background-repeat: no-repeat !important;
+      }
+
+      /* Glass effect for weather panels */
+      .weather-card,
+      .current-weather,
+      .weather-details,
+      .forecast-card,
+      .forecast-item {
+        background: rgba(7, 28, 35, 0.72) !important;
+        border: 1px solid rgba(125, 220, 220, 0.22) !important;
+        border-radius: 17px !important;
+
+        backdrop-filter: blur(13px);
+        -webkit-backdrop-filter: blur(13px);
+
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Search bar */
+      input {
+        border-radius: 12px;
+        border: 1px solid rgba(125, 220, 220, 0.25);
+        background: rgba(10, 25, 30, 0.75);
+      }
+
+      /* Forecast cards */
+      .forecast-card,
+      .forecast-item {
+        transition:
+          transform 0.25s ease,
+          border-color 0.25s ease;
+      }
+
+      .forecast-card:hover,
+      .forecast-item:hover {
+        transform: translateY(-4px);
+        border-color: rgba(75, 230, 190, 0.55) !important;
+      }
+
+      /* ===== AQUAMIND WEATHER PREMIUM LAYOUT ===== */
+
+      /* Main content spacing */
+      .main {
+        min-width: 0;
+        padding: 12px 26px 35px;
+        overflow: visible;
+      }
+
+      /* Current weather and information */
+      .weather-main {
+        grid-template-columns: minmax(280px, 0.9fr) minmax(0, 1.6fr);
+        gap: 18px;
+        margin-top: 20px;
+      }
+
+      .current-card,
+      .weather-info {
+        min-width: 0;
+        min-height: 260px;
+        border-radius: 20px;
+        background: rgba(5, 25, 29, 0.78);
+        border: 1px solid rgba(125, 220, 220, 0.25);
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+      }
+
+      .current-card {
+        position: relative;
+        padding: 28px;
+      }
+
+      .city {
+        color: #d5eee9;
+        font-size: 18px;
+      }
+
+      .big-temp {
+        font-size: clamp(48px, 5vw, 68px);
+        margin-top: 18px;
+      }
+
+      .current-icon {
+        position: absolute;
+        right: 28px;
+        top: 85px;
+        margin: 0;
+        font-size: 76px;
+        filter: drop-shadow(0 5px 15px rgba(255, 200, 80, 0.25));
+      }
+
+      /* Weather details */
+      .weather-info {
+        padding: 24px;
+      }
+
+      .info-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 15px;
+      }
+
+      .info {
+        padding: 15px 8px;
+        border-radius: 13px;
+        background: rgba(255, 255, 255, 0.035);
+      }
+
+      .info-icon {
+        font-size: 27px;
+      }
+
+      .info-value {
+        font-size: 15px;
+      }
+
+      .sun-box {
+        background: rgba(255, 255, 255, 0.055);
+        border-radius: 12px;
+        padding: 15px;
+      }
+
+      /* Seven day forecast: 4 + 3 */
+      .section {
+        margin-top: 26px;
+      }
+
+      .section-title {
+        font-size: 19px;
+        margin-bottom: 15px;
+        color: #f0fff7;
+      }
+
+      .forecast {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 15px;
+      }
+
+      .forecast-card {
+        min-width: 0;
+        min-height: 215px;
+        padding: 20px 12px;
+        border-radius: 17px;
+        background: rgba(5, 28, 32, 0.78) !important;
+        border: 1px solid rgba(125, 220, 220, 0.24);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        transition:
+          transform 0.25s ease,
+          border-color 0.25s ease;
+      }
+
+      .forecast-card:hover {
+        transform: translateY(-5px);
+        border-color: #49e894 !important;
+      }
+
+      .forecast-day {
+        color: #b9e7d9;
+        font-size: 13px;
+      }
+
+      .forecast-date {
+        margin-top: 5px;
+        color: #a6c3c2;
+        font-size: 11px;
+      }
+
+      .forecast-icon {
+        font-size: 34px;
+        margin: 17px 0;
+      }
+
+      .forecast-temp {
+        font-size: 21px;
+      }
+
+      .forecast-low,
+      .forecast-desc {
+        font-size: 11px;
+      }
+
+      .forecast-rain {
+        margin-top: 12px;
+        color: #75d9ff;
+        font-size: 12px;
+      }
+
+      /* Hourly forecast */
+      .hourly {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 13px;
+      }
+
+      .hour-card {
+        background: rgba(5, 28, 32, 0.78);
+        border: 1px solid rgba(125, 220, 220, 0.2);
+        border-radius: 14px;
+        padding: 17px 10px;
+      }
+
+      /* AI insight */
+      .insight {
+        margin-top: 25px;
+        padding: 22px;
+        border-radius: 16px;
+        background: rgba(5, 35, 25, 0.82);
+        backdrop-filter: blur(12px);
+      }
+
+      /* Responsive */
+      @media (max-width: 950px) {
+        .forecast {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .weather-main {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .main {
+          padding: 12px;
+        }
+
+        .forecast {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .info-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .hourly {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .current-icon {
+          right: 18px;
+          font-size: 58px;
+        }
+      }
+
+      /* ===== COMPACT PREMIUM WEATHER LAYOUT ===== */
+
+      .weather-main {
+        gap: 15px;
+        margin-top: 16px;
+      }
+
+      .current-card,
+      .weather-info {
+        min-height: 220px;
+      }
+
+      .current-card {
+        padding: 23px;
+      }
+
+      .big-temp {
+        font-size: 56px;
+        margin-top: 12px;
+      }
+
+      .current-icon {
+        font-size: 65px;
+        top: 75px;
+        right: 24px;
+      }
+
+      .weather-info {
+        padding: 18px;
+      }
+
+      .info {
+        padding: 11px 8px;
+      }
+
+      .info-icon {
+        font-size: 23px;
+      }
+
+      .sun-box {
+        padding: 12px;
+      }
+
+      .section {
+        margin-top: 20px;
+      }
+
+      .section-title {
+        margin-bottom: 12px;
+      }
+
+      .forecast {
+        gap: 12px;
+      }
+
+      .forecast-card {
+        min-height: 185px;
+        padding: 15px 10px;
+      }
+
+      .forecast-icon {
+        margin: 12px 0;
+        font-size: 30px;
+      }
+
+      .forecast-temp {
+        font-size: 19px;
+      }
     </style>
   </head>
 
@@ -583,7 +908,7 @@
         <!-- 5 DAY -->
 
         <section class="section">
-          <div class="section-title">5 Days Forecast</div>
+          <div class="section-title">7-Day Weather Forecast</div>
 
           <div class="forecast" id="forecast">Loading forecast...</div>
         </section>
@@ -1038,11 +1363,15 @@
 
       loadForecast();
 
+      loadHourlyForecast();
+
       /* Update every 10 minutes */
 
       setInterval(loadWeather, 10 * 60 * 1000);
 
       setInterval(loadForecast, 10 * 60 * 1000);
+
+      setInterval(loadHourlyForecast, 10 * 60 * 1000);
     </script>
   </body>
 </html>

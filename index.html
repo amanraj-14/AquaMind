@@ -3,46 +3,115 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AquaMind - Smart Irrigation</title>
-
+    <title>AquaMind | AI Smart Irrigation</title>
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
-    <main class="hero">
-      <div class="logo">
+    <header class="navbar">
+      <a href="index.html" class="logo">
         <span class="logo-icon">♧</span>
-        <span>AquaMind</span>
-      </div>
+        <span>Aqua<span class="green">Mind</span></span>
+      </a>
 
-      <section class="hero-content">
-        <h1>
-          AI-Based Smart Irrigation
-          <span>Recommendation System</span>
-        </h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+      </nav>
+    </header>
 
-        <p>Smart irrigation prediction using soil, crop, and weather data</p>
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <div class="tag">
+            <span class="pulse"></span>
+            AI POWERED SMART AGRICULTURE
+          </div>
 
-        <div class="buttons">
-          <button
-            class="btn primary"
-            id="getStarted"
-            onclick="window.location.href = 'signup.html'"
-          >
-            Get Started
-          </button>
+          <h1>
+            Grow Smarter.<br />
+            Save More <span>Water.</span>
+          </h1>
 
-          <button
-            class="btn secondary"
-            id="loginBtn"
-            onclick="window.location.href = 'login.html'"
-          >
-            Login
-          </button>
+          <p>
+            AI-based smart irrigation recommendation system using soil, crop,
+            and weather data to help optimize water usage and improve farm
+            management.
+          </p>
+
+          <div class="buttons">
+            <a href="signup.html" class="btn primary">
+              Get Started <span>→</span>
+            </a>
+
+            <a href="login.html" class="btn secondary"> Login </a>
+          </div>
+
+          <div class="hero-note">
+            <span>✦</span> Intelligent Irrigation · Smarter Farming
+          </div>
+        </div>
+
+        <!-- DASHBOARD PREVIEW -->
+        <div class="preview-area">
+          <div class="glow"></div>
+
+          <div class="preview-card">
+            <div class="preview-header">
+              <div>
+                <span class="live-dot"></span>
+                FARM OVERVIEW
+              </div>
+              <span class="live">LIVE</span>
+            </div>
+
+            <div class="preview-title">Smart Farm Dashboard</div>
+
+            <div class="preview-stats">
+              <div class="preview-box">
+                <span>Soil Moisture</span>
+                <strong>65%</strong>
+                <small>Optimal level</small>
+              </div>
+
+              <div class="preview-box">
+                <span>Temperature</span>
+                <strong>28°C</strong>
+                <small>Farm weather</small>
+              </div>
+            </div>
+
+            <div class="zone-preview">
+              <div class="zone-heading">
+                <span>🌱 Farm Zone</span>
+                <span class="healthy">Healthy</span>
+              </div>
+
+              <div class="progress">
+                <div></div>
+              </div>
+
+              <div class="zone-footer">
+                <span>Water Management</span>
+                <strong>Optimized</strong>
+              </div>
+            </div>
+
+            <div class="ai-insight">
+              <span>✦ AI INSIGHT</span>
+              <p>
+                Smart irrigation recommendations based on soil and weather
+                conditions.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section class="stats">
+      <!-- STATISTICS -->
+      <section class="stats" id="about">
         <div class="stat">
           <strong>6+</strong>
           <span>CROPS SUPPORTED</span>
@@ -58,8 +127,64 @@
           <span>IRRIGATION INSIGHTS</span>
         </div>
       </section>
+
+      <!-- FEATURES -->
+      <section class="features" id="features">
+        <div class="section-heading">
+          <span>WHAT AQUAMIND OFFERS</span>
+          <h2>Smarter Tools for <span>Better Farming</span></h2>
+          <p>Everything you need to manage irrigation intelligently.</p>
+        </div>
+
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-icon">💧</div>
+            <h3>Smart Irrigation</h3>
+            <p>
+              Get intelligent irrigation recommendations using farm conditions.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">☁️</div>
+            <h3>Weather Insights</h3>
+            <p>
+              Monitor current weather and forecasts for better irrigation
+              planning.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🌱</div>
+            <h3>Farm Zone Mapping</h3>
+            <p>Add and manage multiple farm zones with interactive maps.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Analytics Dashboard</h3>
+            <p>
+              Monitor soil moisture, water usage and irrigation performance.
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <script src="script.js"></script>
-  </body>
+   <footer>
+  <div class="logo">
+    <span class="logo-icon">♧</span>
+    Aqua<span class="green">Mind</span>
+  </div>
+
+  <p>Smart Irrigation. Sustainable Agriculture.</p>
+
+  <div class="developer-credit">
+    Designed & Developed by <strong>Aman Raj</strong>
+  </div>
+
+  <small>© 2026 AquaMind. All rights reserved.</small>
+</footer>
 </html>
+
+

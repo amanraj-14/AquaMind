@@ -264,42 +264,395 @@
           grid-template-columns: 1fr;
         }
       }
+
+      /* AQUAMIND ANALYTICS - PREMIUM THEME */
+
+      /* Farmland background */
+      body {
+        background-color: #031810;
+        background-image:
+          linear-gradient(rgba(3, 20, 12, 0.7), rgba(3, 20, 12, 0.78)),
+          url("./images/farm-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        background: rgba(3, 22, 13, 0.96);
+        border-right: 1px solid rgba(70, 210, 130, 0.2);
+        z-index: 10;
+      }
+
+      .logo {
+        padding-bottom: 25px;
+      }
+
+      .nav a {
+        padding: 14px 12px;
+        margin: 7px 0;
+        border-radius: 11px;
+        transition:
+          background 0.2s ease,
+          color 0.2s ease;
+      }
+
+      .nav a:hover,
+      .nav a.active {
+        background: rgba(35, 190, 105, 0.18);
+        color: #42ed98;
+      }
+
+      /* Main content */
+      .main {
+        min-width: 0;
+        padding: 28px 30px;
+      }
+
+      /* Page heading */
+      .topbar {
+        margin-bottom: 28px;
+      }
+
+      .topbar h1 {
+        font-size: 30px;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+      }
+
+      .topbar p {
+        color: #78c99b;
+        font-size: 15px;
+      }
+
+      /* Back button */
+      .back-btn {
+        border-radius: 11px;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .back-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 7px 20px rgba(35, 220, 130, 0.18);
+      }
+
+      /* Statistics cards */
+      .stats {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px;
+        margin-bottom: 32px;
+      }
+
+      .card,
+      .zone-card {
+        background: rgba(5, 30, 18, 0.82);
+        border: 1px solid rgba(90, 220, 145, 0.22);
+        border-radius: 16px;
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        box-shadow: 0 8px 26px rgba(0, 0, 0, 0.2);
+        transition:
+          border-color 0.25s ease,
+          transform 0.25s ease;
+      }
+
+      .card {
+        min-width: 0;
+        min-height: 145px;
+        padding: 24px;
+      }
+
+      .card:hover,
+      .zone-card:hover {
+        border-color: rgba(60, 230, 140, 0.48);
+        transform: translateY(-3px);
+      }
+
+      .card h3 {
+        font-size: 12px;
+        letter-spacing: 1.2px;
+      }
+
+      .card h2 {
+        font-size: 32px;
+      }
+
+      /* Zone analytics */
+      .section-title {
+        font-size: 22px;
+        margin-bottom: 18px;
+      }
+
+      .zones {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+        gap: 20px;
+        align-items: stretch;
+      }
+
+      .zone-card {
+        min-width: 0;
+        padding: 24px;
+      }
+
+      .zone-header h2 {
+        font-size: 21px;
+      }
+
+      .moisture {
+        font-size: 28px;
+      }
+
+      .bar {
+        height: 10px;
+        margin-top: 16px;
+      }
+
+      .zone-details {
+        gap: 14px;
+        margin-top: 20px;
+      }
+
+      .detail {
+        background: rgba(12, 65, 39, 0.48);
+        border: 1px solid rgba(90, 220, 145, 0.08);
+        border-radius: 10px;
+        padding: 14px;
+      }
+
+      /* Empty state */
+      .empty {
+        background: rgba(5, 30, 18, 0.82);
+        border: 1px solid rgba(90, 220, 145, 0.22);
+        border-radius: 16px;
+        padding: 45px 24px;
+      }
+
+      /* Responsive */
+      @media (max-width: 1000px) {
+        .stats {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 650px) {
+        .sidebar {
+          width: 190px;
+        }
+
+        .main {
+          margin-left: 190px;
+          width: calc(100% - 190px);
+          padding: 20px 14px;
+        }
+
+        .stats {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .topbar {
+          align-items: flex-start;
+          gap: 15px;
+          flex-wrap: wrap;
+        }
+      }
+
+      /* ===== AQUAMIND COMMON SIDEBAR ===== */
+
+      .sidebar {
+        position: fixed !important;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 195px !important;
+        height: 100vh;
+        padding: 18px 15px !important;
+        background: #07170d !important;
+        border-right: 1px solid #174a34 !important;
+        display: flex;
+        flex-direction: column;
+        z-index: 1000;
+        box-sizing: border-box;
+      }
+
+      /* Logo */
+      .sidebar .logo {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        padding: 5px 5px 22px !important;
+        margin: 0 0 15px !important;
+        border-bottom: 1px solid #174a34;
+      }
+
+      .logo-icon {
+        width: 29px;
+        height: 29px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #27d982;
+        border-radius: 8px;
+        color: #43ed9a;
+        font-size: 18px;
+      }
+
+      .logo-text h2 {
+        font-size: 19px !important;
+        color: white;
+        margin: 0;
+      }
+
+      .logo-text h2 span {
+        color: #43ed9a;
+      }
+
+      .logo-text small {
+        display: block;
+        color: #43ed9a;
+        font-size: 9px;
+        letter-spacing: 2px;
+        margin-top: 3px;
+      }
+
+      /* Navigation */
+      .sidebar .nav {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin-top: 5px;
+      }
+
+      .sidebar .nav a {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 11px 12px;
+        border-radius: 9px;
+        color: #79b99a;
+        text-decoration: none !important;
+        font-size: 13px !important;
+        transition: 0.2s ease;
+      }
+
+      .sidebar .nav a span {
+        width: 16px;
+        color: #43d995;
+        text-align: center;
+      }
+
+      .sidebar .nav a:hover,
+      .sidebar .nav a.active {
+        background: #113b20 !important;
+        color: #43ed9a !important;
+      }
+
+      /* System section */
+      .sidebar .system {
+        position: absolute;
+        bottom: 16px;
+        left: 15px;
+        right: 15px;
+        border-top: 1px solid #174a34;
+        padding-top: 15px;
+        color: #83b69a;
+        font-size: 12px;
+        line-height: 2;
+      }
+
+      .system-title {
+        margin-bottom: 3px;
+        color: #83b69a;
+      }
+
+      .sidebar .system b {
+        float: right;
+        color: #43ed9a;
+      }
+
+      /* Main content alignment */
+      .container > .main {
+        margin-left: 195px !important;
+        width: calc(100% - 195px) !important;
+      }
+
+      /* Responsive */
+      @media (max-width: 650px) {
+        .sidebar {
+          width: 175px !important;
+        }
+
+        .container > .main {
+          margin-left: 175px !important;
+          width: calc(100% - 175px) !important;
+        }
+      }
+
+      /* FIX SIDEBAR MENU SPACING */
+
+      .sidebar .nav {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+        align-items: stretch !important;
+        gap: 4px !important;
+        height: auto !important;
+        margin-top: 5px !important;
+        padding: 0 !important;
+      }
+
+      .sidebar .nav a {
+        display: flex !important;
+        align-items: center !important;
+        min-height: 44px !important;
+        height: 44px !important;
+        margin: 0 !important;
+        padding: 0 12px !important;
+        line-height: 1.2 !important;
+        box-sizing: border-box !important;
+      }
+
+      .sidebar .nav a span {
+        flex-shrink: 0;
+      }
+
+      /* Keep SYSTEM section at bottom */
+      .sidebar .system {
+        margin-top: auto !important;
+      }
     </style>
   </head>
 
   <body>
     <div class="container">
       <!-- SIDEBAR -->
+
       <aside class="sidebar">
         <div class="logo">
-          <h2>🌱 AquaMind</h2>
-          <span>AI IRRIGATION</span>
+          <div class="logo-icon">♧</div>
+          <div class="logo-text">
+            <h2>Aqua<span>Mind</span></h2>
+            <small>AI IRRIGATION</small>
+          </div>
         </div>
 
         <nav class="nav">
-          <a href="dashboard.html"> ▦ &nbsp; Overview </a>
-
-          <a href="dashboard.html"> ♧ &nbsp; Zone Map </a>
-
-          <a href="dashboard.html"> ▣ &nbsp; Schedule </a>
-
-          <a href="analytics.html" class="active"> ⌁ &nbsp; Analytics </a>
-
-          <a href="weather.html"> ☂ &nbsp; Weather </a>
-
-          <a href="index.html"> ⚙ &nbsp; Home </a>
+          <a href="dashboard.html"><span>▦</span> Overview</a>
+          <a href="dashboard.html"><span>♧</span> Zone Map</a>
+          <a href="dashboard.html"><span>▣</span> Schedule</a>
+          <a href="analytics.html" class="active"><span>⌁</span> Analytics</a>
+          <a href="weather.html"><span>☂</span> Weather</a>
+          <a href="index.html"><span>⚙</span> Home</a>
         </nav>
 
         <div class="system">
-          SYSTEM<br />
-
-          Sensors
-          <b id="sensorStatus">--</b>
-
-          <br />
-
-          Network
-          <b>Connected</b>
+          <p class="system-title">SYSTEM</p>
+          <div>Sensors <b id="sensorStatus">--</b></div>
+          <div>AI Engine <b>Running</b></div>
+          <div>Network <b>Connected</b></div>
         </div>
       </aside>
 

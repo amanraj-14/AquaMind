@@ -20,3 +20,23 @@ function showSection(sectionId) {
     zoneMapSection.style.display = "none";
   }
 }
+
+let currentLanguage = "en";
+
+async function changeLanguage(lang) {
+  const response = await fetch(`translations/${lang}.json`);
+
+  const translations = await response.json();
+
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    const key = element.dataset.i18n;
+
+    if (translations[key]) {
+      element.textContent = translations[key];
+    }
+  });
+
+  currentLanguage = lang;
+
+  localStorage.setItem("language", lang);
+}
