@@ -1330,8 +1330,24 @@
           }
 
           // Date & Time
-          document.getElementById("dashboardDate").textContent =
-            `${data.date} • ${data.time}`;
+        // Date & Time - Current local device date and time
+function updateDashboardDate() {
+  const now = new Date();
+
+  document.getElementById("dashboardDate").textContent =
+    now.toLocaleString("en-IN", {
+      weekday: "long",
+      day: "2-digit",
+      month: "short",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: true,
+    });
+}
+
+updateDashboardDate();
+setInterval(updateDashboardDate, 60000);
 
           // Water Saved
           document.getElementById("waterSaved").textContent =
