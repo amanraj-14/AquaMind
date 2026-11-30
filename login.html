@@ -476,16 +476,19 @@
         message.textContent = "Logging in...";
 
         try {
-          const response = await fetch("http://localhost:5000/api/auth/login", {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
+          const response = await fetch(
+            "https://aquamind-backend-gkl3.onrender.comisko /api/auth/login",
+            {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+              },
+              body: JSON.stringify({
+                email,
+                password: passwordValue,
+              }),
             },
-            body: JSON.stringify({
-              email,
-              password: passwordValue,
-            }),
-          });
+          );
 
           const data = await response.json();
           message.textContent = data.message || "Login failed.";
