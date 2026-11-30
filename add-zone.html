@@ -542,7 +542,10 @@
             latitude: Number(document.getElementById("latitude").value),
             longitude: Number(document.getElementById("longitude").value),
           };
-
+          if (!zoneData.latitude || !zoneData.longitude) {
+            message.textContent = "Please select a location on the map.";
+            return;
+          }
           try {
             const response = await fetch(
               "https://aquamind-backend-gkl3.onrender.com/api/zones",
@@ -565,7 +568,8 @@
               }, 1000);
             }
           } catch (error) {
-            message.textContent = "Server is not running.";
+            console.error("Add Zone Error:", error);
+            message.textContent = "Error: " + error.message;
           }
         });
     </script>
